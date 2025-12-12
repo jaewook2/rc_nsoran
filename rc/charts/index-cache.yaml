@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  rc:
+  - apiVersion: v1
+    appVersion: "1.0"
+    created: "2025-12-06T15:05:30.721320197Z"
+    description: Standard xApp Helm Chart
+    digest: d0ee8bc21cda69f01def87e6cceb8ff9fc402b11e99f34d31817b8555220a4bc
+    name: rc
+    urls:
+    - charts/rc-1.0.0.tgz
+    version: 1.0.0
+generated: "2025-12-06T15:05:31Z"
+serverInfo: {}
