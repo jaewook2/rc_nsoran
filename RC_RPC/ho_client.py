@@ -42,7 +42,7 @@ def build_request():
     plmn_hex = ensure_even_hex_from_digits(plmn_str)   # "031310"
 
     # 2) Target Cell ID = 2  (여기가 핵심!)
-    target_cell_id = 3
+    target_cell_id = 2
     # "0002" 형태 (마지막 바이트 0x02가 되게)
     target_cell_hex = cell_id_to_hex(target_cell_id, width_bytes=2)  # "0002"
 
